@@ -23,21 +23,29 @@ A C++ based Command Line Interface (CLI) application designed to calculate Zakat
 
 ## 🖥️ How to Run Locally
 
+Follow these steps to run the application on your local machine:
+
 1. Clone this repository:
 ```bash
-git clone [https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git](https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git)
+git clone [https://github.com/xyz17-dom/calculat_zakat.git](https://github.com/xyz17-dom/calculat_zakat.git)
 ```
 2. Navigate to the project directory:
 ```bash
-cd YOUR_REPO_NAME
+cd calculat_zakat
 ```
-3. Compile the code (adjust the filename if yours is different, e.g., `main.cpp`):
+3. Compile the code (adjust `main.cpp` if your source file uses a different name):
 ```bash
 g++ main.cpp -o ZakatCalculator
 ```
 4. Run the executable:
-- **On Windows**: `ZakatCalculator.exe`
-- **On Linux/macOS**: `./ZakatCalculator`
+- **On Windows**: 
+  ```bash
+  ZakatCalculator.exe
+  ```
+- **On Linux/macOS**: 
+  ```bash
+  ./ZakatCalculator
+  ```
 
 ---
 *Developed as the first core programming project (Project 1) in Semester 1.*
